@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amarante&display=swap');
+
+body {
+    padding: 0%;
+    margin: 0%;
+}
+
+main {
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+body {
+    background: linear-gradient(to bottom, rgba(2, 2, 2, 0.842), rgba(235, 6, 6, 0.301)), url(berserk_wallpaper.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h1 {
+    text-decoration: none;
+    padding: 0 0 0 0;
+    text-align: center;
+}
+
+h1 a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Metal Mania", system-ui;
+    font-size: 250%;
+    font-style: oblique;
+    text-decoration: none;
+    color: rgb(221, 0, 0);
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-around;
+    padding: 0;
+    margin: 0;
+    overflow: hidden; 
+    list-style-type: none;
+}
+
+.navbar a {
+    border-radius: 5px;
+    padding: 15px;
+    color: white;
+    display: block;
+    text-align: center;
+    font-family: "Metal Mania", system-ui;
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: 0.5s;
+    background-color: black;
+}
+
+.navbar a:hover {
+    background-color: rgb(170, 19, 19);
+}
+
+.navbar li {
+    float: left;
+}
+
+h2 {
+    font-family: "Metal Mania", system-ui;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+}
+
+p {
+    color: white;
+}
+
+/* Personnages */
+
+#text_1 {
+  font-family: "Amarante", serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 22px;
+}
+
+#text_2 {
+  font-family: "Uncial Antiqua", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 20px;
+}
+
+#text_3 {
+  font-family: "Uncial Antiqua", system-ui;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 20px;
+}
+
+.gallerie {
+    display: flex;
+    gap: 24px; /* Espace entre les images */
+    justify-content: center; /* Centrage horizontale */ 
+    flex-wrap: wrap; /* Retour à la ligne si trop d'images */
+}
+
+.gallerie_img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover; /* Garde l'image bien cadrée dans la taille indiquée */
+    border-radius: 8px;
+    box-shadow: 0 2px 18px rgba(0,0,0,0.2);
+    transition: transform 0.2s;
+
+}
+
+.gallerie_img:hover {
+    transition: 0.5s;
+    background: linear-gradient(rgba(0, 0, 0, 0.301));
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.gal-item {
+    position: relative;
+    display: inline-block;
+}
+
+.img-tooltip {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  transform: translateX(-50%);
+  background: rgba(30,30,30,0.75);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 1rem;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.gal-item:hover .img-tooltip {
+    display: block;
+}
